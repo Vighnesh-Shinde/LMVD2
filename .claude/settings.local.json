@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la /home/rit/Desktop/Capstone_G2/LMVD2/ && echo \"---PARENT---\" && ls -la /home/rit/Desktop/Capstone_G2/)",
+      "Bash(python3 -c ' *)",
+      "Bash(nvidia-smi)",
+      "Bash(lspci)",
+      "Bash(timeout 900 python3 scripts/explore_and_validate_dataset.py --limit 12 --workers 3)",
+      "Bash(rm -f cache/*.npz)",
+      "Bash(nohup python3 scripts/explore_and_validate_dataset.py --workers 3)",
+      "Bash(echo \"launched pid $!\")",
+      "Bash(python3 -u scripts/explore_and_validate_dataset.py --workers 3)",
+      "Bash(tee results/validation_run.log)",
+      "Bash(pip download *)",
+      "Bash(timeout 120 pip index versions torch --index-url https://download.pytorch.org/whl/cu126)",
+      "Bash(python3 -c \"import sys;print\\(f'cp{sys.version_info.major}{sys.version_info.minor}'\\)\")",
+      "Bash(pip install *)",
+      "Bash(break)",
+      "Bash(python3 -c \"import time;time.sleep\\(10\\)\")",
+      "Bash(python3 -u scripts/train_cv.py --protocol both --epochs 60 --batch-size 16 --workers 2)",
+      "Bash(sed -n '/participant: per-fold/,/^$/p' results/train_log.txt)",
+      "Bash(sed -n '/participant: pooled/,/LMTformer/p' results/train_log.txt)",
+      "Bash(timeout 600 python3 -c ' *)",
+      "Bash(timeout 700 python3 -c ' *)",
+      "Bash(timeout 800 python3 -c ' *)",
+      "Bash(python3 -u scripts/train_cv.py --protocol both --epochs 30 --batch-size 16 --workers 2 --tag _v2)"
+    ]
+  }
+}

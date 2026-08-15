@@ -1,0 +1,671 @@
+==============================================================================
+LMVD  GatedAVFormer  10-fold cross-validation
+==============================================================================
+
+Loading validated feature cache...
+
+Inferring participant groups from landmark-shape signatures...
+
+Model parameters:
+  visual_encoder   1,997,156
+  audio_encoder    1,532,672
+  fusion           1,289,352
+  head             99,842
+  total            4,919,794
+  (MDDformer: 920,000)
+
+Device: cuda
+
+==============================================================================
+PROTOCOL: participant
+==============================================================================
+
+  participant-leakage check per fold:
+  fold   train    val  shared_ppl  contam_val  contam%  val_pos
+     1    1637    186           0           0      0.0   0.6075
+     2    1651    172           0           0      0.0   0.5291
+     3    1647    176           0           0      0.0   0.4886
+     4    1637    186           0           0      0.0   0.5054
+     5    1642    181           0           0      0.0   0.4586
+     6    1633    190           0           0      0.0   0.4421
+     7    1630    193           0           0      0.0   0.5026
+     8    1640    183           0           0      0.0   0.4645
+     9    1650    173           0           0      0.0    0.474
+    10    1640    183           0           0      0.0   0.5082
+  TOTAL contaminated validation samples: 0 / 1823  (0.00%)
+  -> enforced participant-disjoint; assertion raises on any overlap.
+
+  --- fold 1/10  train 1637  val 186 ---
+    [f1] ep  1  loss 1.1120  acc 69.35  F1w 69.23  pF1 66.68  gate a 0.50±0.001 v 0.50±0.001  (10s)
+    [f1] ep  2  loss 1.0227  acc 65.05  F1w 65.45  pF1 65.33  gate a 0.51±0.001 v 0.50±0.001  (9s)
+    [f1] ep  3  loss 0.9996  acc 68.28  F1w 68.58  pF1 65.88  gate a 0.51±0.003 v 0.50±0.002  (9s)
+    [f1] ep  4  loss 0.9732  acc 72.58  F1w 72.77  pF1 69.70  gate a 0.50±0.003 v 0.50±0.002  (9s)
+    [f1] ep  5  loss 0.9307  acc 73.66  F1w 73.74  pF1 71.38  gate a 0.50±0.002 v 0.51±0.002  (9s)
+    [f1] ep  6  loss 0.9358  acc 74.19  F1w 74.25  pF1 73.37  gate a 0.50±0.004 v 0.51±0.003  (9s)
+    [f1] ep  7  loss 0.9319  acc 72.58  F1w 72.67  pF1 71.38  gate a 0.50±0.005 v 0.51±0.004  (9s)
+    [f1] ep  8  loss 0.8999  acc 73.66  F1w 73.74  pF1 73.58  gate a 0.50±0.006 v 0.51±0.004  (9s)
+    [f1] ep  9  loss 0.8821  acc 74.19  F1w 74.19  pF1 72.75  gate a 0.50±0.008 v 0.51±0.006  (9s)
+    [f1] ep 10  loss 0.8695  acc 74.19  F1w 74.31  pF1 72.85  gate a 0.50±0.009 v 0.51±0.006  (9s)
+    [f1] ep 11  loss 0.8802  acc 72.58  F1w 72.61  pF1 70.02  gate a 0.50±0.010 v 0.51±0.006  (9s)
+    [f1] ep 12  loss 0.8573  acc 72.58  F1w 72.61  pF1 70.76  gate a 0.50±0.011 v 0.51±0.007  (9s)
+    [f1] ep 13  loss 0.8354  acc 72.58  F1w 72.67  pF1 73.58  gate a 0.49±0.010 v 0.51±0.007  (9s)
+    [f1] ep 14  loss 0.8196  acc 73.12  F1w 73.23  pF1 72.22  gate a 0.49±0.011 v 0.51±0.007  (9s)
+    [f1] ep 15  loss 0.7955  acc 72.58  F1w 72.72  pF1 71.59  gate a 0.50±0.012 v 0.51±0.008  (9s)
+    [f1] ep 16  loss 0.7825  acc 71.51  F1w 71.70  pF1 71.68  gate a 0.50±0.012 v 0.51±0.008  (9s)
+    [f1] ep 17  loss 0.7564  acc 72.04  F1w 72.26  pF1 72.46  gate a 0.50±0.012 v 0.51±0.008  (9s)
+    [f1] ep 18  loss 0.7434  acc 72.58  F1w 72.77  pF1 73.10  gate a 0.50±0.013 v 0.51±0.008  (9s)
+    [f1] ep 19  loss 0.7221  acc 70.97  F1w 71.19  pF1 71.04  gate a 0.50±0.013 v 0.51±0.008  (9s)
+    [f1] ep 20  loss 0.7152  acc 71.51  F1w 71.74  pF1 71.75  gate a 0.50±0.014 v 0.51±0.009  (9s)
+    [f1] ep 21  loss 0.6897  acc 72.04  F1w 72.32  pF1 73.86  gate a 0.50±0.015 v 0.51±0.009  (9s)
+    [f1] ep 22  loss 0.6746  acc 71.51  F1w 71.80  pF1 73.21  gate a 0.50±0.015 v 0.51±0.009  (9s)
+    [f1] ep 23  loss 0.6733  acc 71.51  F1w 71.77  pF1 73.16  gate a 0.50±0.016 v 0.51±0.010  (9s)
+    [f1] ep 24  loss 0.6686  acc 71.51  F1w 71.77  pF1 73.16  gate a 0.50±0.016 v 0.51±0.010  (9s)
+    [f1] ep 25  loss 0.6468  acc 70.97  F1w 71.26  pF1 72.52  gate a 0.50±0.017 v 0.51±0.010  (9s)
+    [f1] ep 26  loss 0.6574  acc 70.97  F1w 71.28  pF1 72.52  gate a 0.50±0.017 v 0.51±0.010  (9s)
+    [f1] ep 27  loss 0.6414  acc 70.97  F1w 71.28  pF1 71.82  gate a 0.50±0.018 v 0.51±0.010  (9s)
+    [f1] ep 28  loss 0.6410  acc 70.97  F1w 71.28  pF1 71.18  gate a 0.50±0.018 v 0.51±0.010  (9s)
+    [f1] ep 29  loss 0.6378  acc 70.97  F1w 71.28  pF1 71.18  gate a 0.50±0.018 v 0.51±0.010  (9s)
+    [f1] ep 30  loss 0.6331  acc 70.97  F1w 71.28  pF1 71.18  gate a 0.50±0.018 v 0.51±0.010  (9s)
+    [f1] BEST ep21  acc 72.04  F1w 72.32  participant-F1 73.86
+
+  --- fold 2/10  train 1651  val 172 ---
+    [f2] ep  1  loss 1.1217  acc 65.70  F1w 65.61  pF1 64.12  gate a 0.50±0.001 v 0.50±0.001  (10s)
+    [f2] ep  2  loss 1.0226  acc 75.00  F1w 75.01  pF1 75.86  gate a 0.50±0.003 v 0.50±0.001  (9s)
+    [f2] ep  3  loss 1.0053  acc 76.16  F1w 76.18  pF1 76.50  gate a 0.49±0.005 v 0.50±0.005  (9s)
+    [f2] ep  4  loss 0.9637  acc 76.74  F1w 76.74  pF1 76.36  gate a 0.49±0.005 v 0.50±0.007  (9s)
+    [f2] ep  5  loss 0.9645  acc 75.58  F1w 75.59  pF1 75.14  gate a 0.49±0.005 v 0.50±0.008  (9s)
+    [f2] ep  6  loss 0.9532  acc 76.74  F1w 76.76  pF1 77.88  gate a 0.48±0.006 v 0.50±0.008  (9s)
+    [f2] ep  7  loss 0.9398  acc 75.00  F1w 75.02  pF1 76.52  gate a 0.48±0.006 v 0.51±0.010  (9s)
+    [f2] ep  8  loss 0.9282  acc 76.74  F1w 76.76  pF1 77.90  gate a 0.48±0.008 v 0.50±0.012  (9s)
+    [f2] ep  9  loss 0.8990  acc 78.49  F1w 78.46  pF1 77.93  gate a 0.48±0.008 v 0.51±0.013  (9s)
+    [f2] ep 10  loss 0.8943  acc 77.91  F1w 77.76  pF1 76.52  gate a 0.48±0.009 v 0.51±0.013  (9s)
+    [f2] ep 11  loss 0.8753  acc 79.65  F1w 79.49  pF1 77.20  gate a 0.48±0.010 v 0.51±0.012  (9s)
+    [f2] ep 12  loss 0.8651  acc 77.91  F1w 77.76  pF1 77.20  gate a 0.48±0.012 v 0.51±0.013  (9s)
+    [f2] ep 13  loss 0.8386  acc 77.91  F1w 77.80  pF1 77.22  gate a 0.48±0.014 v 0.51±0.014  (9s)
+    [f2] ep 14  loss 0.8401  acc 76.74  F1w 76.58  pF1 75.11  gate a 0.48±0.016 v 0.51±0.015  (9s)
+    [f2] ep 15  loss 0.8086  acc 77.33  F1w 77.30  pF1 75.17  gate a 0.48±0.018 v 0.51±0.015  (9s)
+    [f2] ep 16  loss 0.8016  acc 74.42  F1w 74.33  pF1 73.79  gate a 0.48±0.018 v 0.51±0.015  (9s)
+    [f2] ep 17  loss 0.7964  acc 74.42  F1w 74.29  pF1 74.46  gate a 0.48±0.018 v 0.51±0.015  (9s)
+    [f2] ep 18  loss 0.7808  acc 74.42  F1w 74.33  pF1 74.48  gate a 0.48±0.019 v 0.51±0.015  (9s)
+    [f2] ep 19  loss 0.7697  acc 72.67  F1w 72.60  pF1 72.41  gate a 0.48±0.019 v 0.51±0.016  (9s)
+    [f2] ep 20  loss 0.7331  acc 73.84  F1w 73.77  pF1 71.72  gate a 0.48±0.019 v 0.51±0.016  (9s)
+    [f2] ep 21  loss 0.7158  acc 74.42  F1w 74.40  pF1 73.10  gate a 0.48±0.019 v 0.51±0.016  (9s)
+    [f2] ep 22  loss 0.7004  acc 74.42  F1w 74.37  pF1 71.72  gate a 0.48±0.019 v 0.51±0.016  (9s)
+    [f2] ep 23  loss 0.6988  acc 75.00  F1w 74.94  pF1 73.10  gate a 0.48±0.019 v 0.51±0.016  (9s)
+    [f2] ep 24  loss 0.6760  acc 75.58  F1w 75.50  pF1 73.78  gate a 0.48±0.018 v 0.51±0.016  (9s)
+    [f2] early stop at epoch 24 (no participant-F1 gain for 15 epochs)
+    [f2] BEST ep9  acc 78.49  F1w 78.46  participant-F1 77.93
+
+  --- fold 3/10  train 1647  val 176 ---
+    [f3] ep  1  loss 1.1215  acc 69.89  F1w 69.88  pF1 65.91  gate a 0.49±0.001 v 0.49±0.002  (9s)
+    [f3] ep  2  loss 1.0371  acc 72.16  F1w 72.12  pF1 67.27  gate a 0.49±0.002 v 0.49±0.001  (9s)
+    [f3] ep  3  loss 0.9747  acc 74.43  F1w 74.39  pF1 68.67  gate a 0.50±0.003 v 0.50±0.005  (9s)
+    [f3] ep  4  loss 0.9748  acc 73.30  F1w 73.23  pF1 68.92  gate a 0.50±0.007 v 0.50±0.006  (9s)
+    [f3] ep  5  loss 0.9555  acc 73.30  F1w 73.30  pF1 67.88  gate a 0.49±0.012 v 0.50±0.005  (9s)
+    [f3] ep  6  loss 0.9274  acc 74.43  F1w 74.39  pF1 71.04  gate a 0.49±0.009 v 0.50±0.003  (9s)
+    [f3] ep  7  loss 0.9317  acc 75.00  F1w 74.99  pF1 70.48  gate a 0.49±0.008 v 0.50±0.002  (9s)
+    [f3] ep  8  loss 0.9121  acc 75.57  F1w 75.56  pF1 71.20  gate a 0.49±0.009 v 0.50±0.003  (9s)
+    [f3] ep  9  loss 0.9065  acc 74.43  F1w 74.43  pF1 70.55  gate a 0.49±0.009 v 0.50±0.002  (9s)
+    [f3] ep 10  loss 0.8814  acc 75.00  F1w 75.00  pF1 70.61  gate a 0.49±0.009 v 0.50±0.003  (9s)
+    [f3] ep 11  loss 0.8501  acc 73.86  F1w 73.87  pF1 69.96  gate a 0.49±0.010 v 0.50±0.003  (9s)
+    [f3] ep 12  loss 0.8516  acc 73.86  F1w 73.87  pF1 70.66  gate a 0.49±0.010 v 0.50±0.003  (9s)
+    [f3] ep 13  loss 0.8286  acc 76.70  F1w 76.71  pF1 73.35  gate a 0.49±0.012 v 0.50±0.005  (9s)
+    [f3] ep 14  loss 0.8308  acc 73.86  F1w 73.87  pF1 69.96  gate a 0.49±0.012 v 0.50±0.005  (9s)
+    [f3] ep 15  loss 0.8026  acc 73.30  F1w 73.29  pF1 70.00  gate a 0.49±0.013 v 0.50±0.006  (9s)
+    [f3] ep 16  loss 0.7599  acc 72.16  F1w 72.15  pF1 67.97  gate a 0.49±0.013 v 0.50±0.007  (9s)
+    [f3] ep 17  loss 0.7599  acc 72.16  F1w 72.15  pF1 67.27  gate a 0.49±0.014 v 0.50±0.007  (9s)
+    [f3] ep 18  loss 0.7439  acc 71.59  F1w 71.58  pF1 66.61  gate a 0.48±0.015 v 0.50±0.008  (9s)
+    [f3] ep 19  loss 0.7281  acc 73.86  F1w 73.86  pF1 69.96  gate a 0.48±0.015 v 0.50±0.008  (9s)
+    [f3] ep 20  loss 0.7133  acc 73.86  F1w 73.87  pF1 69.90  gate a 0.48±0.016 v 0.50±0.009  (9s)
+    [f3] ep 21  loss 0.7031  acc 72.73  F1w 72.73  pF1 68.53  gate a 0.48±0.016 v 0.50±0.009  (9s)
+    [f3] ep 22  loss 0.6927  acc 73.30  F1w 73.30  pF1 69.25  gate a 0.48±0.017 v 0.50±0.009  (9s)
+    [f3] ep 23  loss 0.6660  acc 72.16  F1w 72.15  pF1 68.59  gate a 0.48±0.017 v 0.50±0.009  (9s)
+    [f3] ep 24  loss 0.6485  acc 72.16  F1w 72.16  pF1 69.18  gate a 0.48±0.017 v 0.50±0.009  (9s)
+    [f3] ep 25  loss 0.6430  acc 73.30  F1w 73.29  pF1 70.61  gate a 0.48±0.017 v 0.50±0.008  (9s)
+    [f3] ep 26  loss 0.6333  acc 73.30  F1w 73.29  pF1 70.61  gate a 0.48±0.017 v 0.50±0.008  (9s)
+    [f3] ep 27  loss 0.6447  acc 73.30  F1w 73.29  pF1 70.61  gate a 0.48±0.017 v 0.50±0.008  (9s)
+    [f3] ep 28  loss 0.6269  acc 72.73  F1w 72.73  pF1 70.61  gate a 0.48±0.017 v 0.50±0.008  (9s)
+    [f3] early stop at epoch 28 (no participant-F1 gain for 15 epochs)
+    [f3] BEST ep13  acc 76.70  F1w 76.71  participant-F1 73.35
+
+  --- fold 4/10  train 1637  val 186 ---
+    [f4] ep  1  loss 1.1167  acc 67.74  F1w 67.74  pF1 64.32  gate a 0.50±0.001 v 0.50±0.001  (9s)
+    [f4] ep  2  loss 1.0135  acc 70.43  F1w 70.42  pF1 65.57  gate a 0.49±0.001 v 0.51±0.002  (9s)
+    [f4] ep  3  loss 1.0115  acc 73.12  F1w 73.10  pF1 69.55  gate a 0.50±0.001 v 0.51±0.001  (9s)
+    [f4] ep  4  loss 0.9646  acc 74.19  F1w 74.03  pF1 71.66  gate a 0.50±0.001 v 0.51±0.003  (9s)
+    [f4] ep  5  loss 0.9512  acc 73.12  F1w 73.06  pF1 71.26  gate a 0.49±0.004 v 0.51±0.005  (9s)
+    [f4] ep  6  loss 0.9456  acc 74.19  F1w 73.92  pF1 71.54  gate a 0.49±0.007 v 0.51±0.005  (9s)
+    [f4] ep  7  loss 0.9246  acc 73.12  F1w 72.89  pF1 69.57  gate a 0.49±0.005 v 0.51±0.004  (9s)
+    [f4] ep  8  loss 0.9044  acc 75.27  F1w 75.06  pF1 72.28  gate a 0.49±0.004 v 0.51±0.004  (9s)
+    [f4] ep  9  loss 0.8811  acc 74.73  F1w 74.54  pF1 72.39  gate a 0.49±0.004 v 0.51±0.005  (9s)
+    [f4] ep 10  loss 0.8905  acc 74.73  F1w 74.54  pF1 70.31  gate a 0.49±0.005 v 0.51±0.005  (9s)
+    [f4] ep 11  loss 0.8598  acc 73.66  F1w 73.51  pF1 69.09  gate a 0.50±0.005 v 0.51±0.005  (9s)
+    [f4] ep 12  loss 0.8443  acc 74.19  F1w 74.03  pF1 71.16  gate a 0.50±0.004 v 0.50±0.006  (9s)
+    [f4] ep 13  loss 0.8400  acc 74.19  F1w 73.98  pF1 71.05  gate a 0.50±0.004 v 0.50±0.006  (9s)
+    [f4] ep 14  loss 0.8197  acc 75.81  F1w 75.67  pF1 71.78  gate a 0.49±0.005 v 0.51±0.007  (9s)
+    [f4] ep 15  loss 0.7918  acc 74.73  F1w 74.59  pF1 69.70  gate a 0.49±0.005 v 0.51±0.007  (9s)
+    [f4] ep 16  loss 0.7846  acc 74.73  F1w 74.54  pF1 69.57  gate a 0.49±0.006 v 0.51±0.007  (9s)
+    [f4] ep 17  loss 0.7585  acc 74.19  F1w 74.03  pF1 69.57  gate a 0.49±0.006 v 0.51±0.008  (9s)
+    [f4] ep 18  loss 0.7509  acc 74.73  F1w 74.59  pF1 70.31  gate a 0.49±0.006 v 0.51±0.008  (9s)
+    [f4] ep 19  loss 0.7234  acc 73.12  F1w 72.94  pF1 68.96  gate a 0.49±0.007 v 0.51±0.009  (9s)
+    [f4] ep 20  loss 0.7179  acc 73.12  F1w 72.99  pF1 68.35  gate a 0.49±0.008 v 0.51±0.009  (9s)
+    [f4] ep 21  loss 0.6877  acc 72.58  F1w 72.43  pF1 68.35  gate a 0.49±0.009 v 0.51±0.010  (9s)
+    [f4] ep 22  loss 0.6942  acc 73.12  F1w 72.94  pF1 68.35  gate a 0.49±0.009 v 0.51±0.010  (9s)
+    [f4] ep 23  loss 0.6690  acc 73.12  F1w 72.94  pF1 69.09  gate a 0.49±0.009 v 0.51±0.010  (9s)
+    [f4] ep 24  loss 0.6568  acc 73.12  F1w 72.94  pF1 69.09  gate a 0.49±0.010 v 0.51±0.011  (9s)
+    [f4] early stop at epoch 24 (no participant-F1 gain for 15 epochs)
+    [f4] BEST ep9  acc 74.73  F1w 74.54  participant-F1 72.39
+
+  --- fold 5/10  train 1642  val 181 ---
+    [f5] ep  1  loss 1.1205  acc 64.64  F1w 64.62  pF1 65.20  gate a 0.50±0.001 v 0.50±0.001  (9s)
+    [f5] ep  2  loss 1.0236  acc 75.14  F1w 75.08  pF1 75.50  gate a 0.50±0.001 v 0.49±0.002  (9s)
+    [f5] ep  3  loss 1.0000  acc 70.72  F1w 70.73  pF1 71.58  gate a 0.50±0.003 v 0.50±0.003  (9s)
+    [f5] ep  4  loss 0.9614  acc 72.93  F1w 72.97  pF1 73.07  gate a 0.49±0.003 v 0.50±0.006  (9s)
+    [f5] ep  5  loss 0.9497  acc 75.69  F1w 75.69  pF1 76.48  gate a 0.49±0.003 v 0.50±0.006  (9s)
+    [f5] ep  6  loss 0.9265  acc 74.59  F1w 74.49  pF1 74.14  gate a 0.49±0.004 v 0.50±0.005  (9s)
+    [f5] ep  7  loss 0.9244  acc 76.24  F1w 76.13  pF1 76.29  gate a 0.49±0.004 v 0.50±0.005  (9s)
+    [f5] ep  8  loss 0.8980  acc 74.03  F1w 74.02  pF1 72.97  gate a 0.49±0.006 v 0.49±0.006  (9s)
+    [f5] ep  9  loss 0.8859  acc 75.69  F1w 75.60  pF1 74.90  gate a 0.49±0.005 v 0.49±0.008  (9s)
+    [f5] ep 10  loss 0.8840  acc 74.03  F1w 73.95  pF1 72.86  gate a 0.49±0.006 v 0.49±0.009  (9s)
+    [f5] ep 11  loss 0.8532  acc 74.59  F1w 74.49  pF1 72.86  gate a 0.49±0.008 v 0.49±0.009  (9s)
+    [f5] ep 12  loss 0.8392  acc 75.69  F1w 75.55  pF1 74.14  gate a 0.49±0.009 v 0.49±0.010  (9s)
+    [f5] ep 13  loss 0.8235  acc 75.69  F1w 75.60  pF1 74.25  gate a 0.49±0.009 v 0.49±0.011  (9s)
+    [f5] ep 14  loss 0.8367  acc 74.59  F1w 74.56  pF1 73.71  gate a 0.49±0.010 v 0.50±0.011  (9s)
+    [f5] ep 15  loss 0.8040  acc 74.03  F1w 73.99  pF1 72.97  gate a 0.48±0.010 v 0.50±0.011  (9s)
+    [f5] ep 16  loss 0.7666  acc 74.59  F1w 74.59  pF1 74.36  gate a 0.49±0.010 v 0.49±0.011  (9s)
+    [f5] ep 17  loss 0.7610  acc 75.69  F1w 75.71  pF1 75.18  gate a 0.49±0.010 v 0.49±0.012  (9s)
+    [f5] ep 18  loss 0.7485  acc 75.69  F1w 75.69  pF1 74.45  gate a 0.49±0.010 v 0.49±0.013  (9s)
+    [f5] ep 19  loss 0.7364  acc 76.80  F1w 76.77  pF1 76.39  gate a 0.49±0.009 v 0.49±0.014  (9s)
+    [f5] ep 20  loss 0.7201  acc 77.35  F1w 77.34  pF1 76.39  gate a 0.49±0.009 v 0.50±0.014  (9s)
+    [f5] early stop at epoch 20 (no participant-F1 gain for 15 epochs)
+    [f5] BEST ep5  acc 75.69  F1w 75.69  participant-F1 76.48
+
+  --- fold 6/10  train 1633  val 190 ---
+    [f6] ep  1  loss 1.1014  acc 63.68  F1w 62.63  pF1 59.47  gate a 0.50±0.001 v 0.50±0.001  (9s)
+    [f6] ep  2  loss 1.0343  acc 70.53  F1w 70.39  pF1 69.08  gate a 0.51±0.003 v 0.49±0.001  (9s)
+    [f6] ep  3  loss 1.0121  acc 72.11  F1w 72.09  pF1 70.43  gate a 0.50±0.003 v 0.49±0.004  (9s)
+    [f6] ep  4  loss 0.9962  acc 72.63  F1w 72.24  pF1 70.48  gate a 0.50±0.008 v 0.49±0.004  (9s)
+    [f6] ep  5  loss 0.9278  acc 72.11  F1w 72.00  pF1 70.18  gate a 0.50±0.009 v 0.49±0.007  (9s)
+    [f6] ep  6  loss 0.9334  acc 72.11  F1w 71.94  pF1 68.22  gate a 0.50±0.006 v 0.48±0.007  (9s)
+    [f6] ep  7  loss 0.8966  acc 72.11  F1w 72.05  pF1 70.31  gate a 0.50±0.006 v 0.49±0.007  (9s)
+    [f6] ep  8  loss 0.8861  acc 73.16  F1w 73.06  pF1 69.70  gate a 0.50±0.007 v 0.48±0.008  (9s)
+    [f6] ep  9  loss 0.8793  acc 74.74  F1w 74.56  pF1 69.70  gate a 0.50±0.009 v 0.48±0.008  (9s)
+    [f6] ep 10  loss 0.8565  acc 73.16  F1w 73.14  pF1 70.43  gate a 0.50±0.012 v 0.48±0.010  (9s)
+    [f6] ep 11  loss 0.8644  acc 71.58  F1w 71.58  pF1 70.43  gate a 0.50±0.011 v 0.48±0.011  (9s)
+    [f6] ep 12  loss 0.8328  acc 72.11  F1w 72.09  pF1 70.43  gate a 0.50±0.011 v 0.48±0.012  (9s)
+    [f6] ep 13  loss 0.8447  acc 72.63  F1w 72.63  pF1 70.43  gate a 0.50±0.012 v 0.48±0.014  (9s)
+    [f6] ep 14  loss 0.8000  acc 71.58  F1w 71.58  pF1 68.48  gate a 0.50±0.013 v 0.49±0.016  (9s)
+    [f6] ep 15  loss 0.7930  acc 70.53  F1w 70.49  pF1 68.35  gate a 0.50±0.013 v 0.49±0.017  (9s)
+    [f6] ep 16  loss 0.7762  acc 70.00  F1w 69.98  pF1 68.96  gate a 0.50±0.013 v 0.49±0.016  (9s)
+    [f6] ep 17  loss 0.7520  acc 68.95  F1w 68.97  pF1 68.35  gate a 0.50±0.014 v 0.48±0.016  (9s)
+    [f6] ep 18  loss 0.7335  acc 70.00  F1w 70.02  pF1 69.09  gate a 0.50±0.015 v 0.48±0.016  (9s)
+    [f6] ep 19  loss 0.7165  acc 70.53  F1w 70.53  pF1 69.70  gate a 0.50±0.015 v 0.49±0.016  (9s)
+    [f6] early stop at epoch 19 (no participant-F1 gain for 15 epochs)
+    [f6] BEST ep4  acc 72.63  F1w 72.24  participant-F1 70.48
+
+  --- fold 7/10  train 1630  val 193 ---
+    [f7] ep  1  loss 1.1288  acc 69.95  F1w 69.80  pF1 67.13  gate a 0.50±0.000 v 0.51±0.001  (9s)
+    [f7] ep  2  loss 1.0166  acc 76.68  F1w 76.67  pF1 71.81  gate a 0.50±0.001 v 0.51±0.002  (9s)
+    [f7] ep  3  loss 1.0054  acc 73.58  F1w 73.52  pF1 69.03  gate a 0.48±0.003 v 0.51±0.001  (9s)
+    [f7] ep  4  loss 0.9866  acc 75.13  F1w 75.07  pF1 70.29  gate a 0.48±0.006 v 0.51±0.003  (8s)
+    [f7] ep  5  loss 0.9450  acc 75.13  F1w 75.09  pF1 71.97  gate a 0.49±0.007 v 0.51±0.003  (9s)
+    [f7] ep  6  loss 0.9343  acc 74.61  F1w 74.58  pF1 70.68  gate a 0.48±0.008 v 0.51±0.002  (8s)
+    [f7] ep  7  loss 0.9248  acc 75.65  F1w 75.58  pF1 70.43  gate a 0.48±0.008 v 0.51±0.002  (8s)
+    [f7] ep  8  loss 0.9241  acc 75.13  F1w 75.07  pF1 70.43  gate a 0.48±0.009 v 0.51±0.002  (9s)
+    [f7] ep  9  loss 0.8997  acc 74.61  F1w 74.56  pF1 69.80  gate a 0.47±0.008 v 0.51±0.003  (8s)
+    [f7] ep 10  loss 0.8715  acc 75.65  F1w 75.60  pF1 70.56  gate a 0.48±0.008 v 0.51±0.003  (8s)
+    [f7] ep 11  loss 0.8763  acc 76.17  F1w 76.08  pF1 71.84  gate a 0.48±0.009 v 0.51±0.004  (9s)
+    [f7] ep 12  loss 0.8454  acc 74.61  F1w 74.50  pF1 69.80  gate a 0.48±0.009 v 0.51±0.005  (9s)
+    [f7] ep 13  loss 0.8309  acc 74.09  F1w 74.00  pF1 69.16  gate a 0.48±0.010 v 0.51±0.006  (9s)
+    [f7] ep 14  loss 0.8250  acc 74.61  F1w 74.56  pF1 70.04  gate a 0.48±0.010 v 0.51±0.006  (9s)
+    [f7] ep 15  loss 0.8081  acc 75.13  F1w 75.09  pF1 70.79  gate a 0.48±0.010 v 0.51±0.007  (9s)
+    [f7] ep 16  loss 0.7893  acc 75.65  F1w 75.60  pF1 70.68  gate a 0.48±0.011 v 0.51±0.008  (9s)
+    [f7] ep 17  loss 0.7678  acc 74.61  F1w 74.54  pF1 69.93  gate a 0.48±0.011 v 0.51±0.009  (9s)
+    [f7] ep 18  loss 0.7639  acc 73.58  F1w 73.52  pF1 69.93  gate a 0.48±0.011 v 0.51±0.009  (9s)
+    [f7] ep 19  loss 0.7419  acc 74.09  F1w 74.05  pF1 70.68  gate a 0.48±0.011 v 0.51±0.009  (9s)
+    [f7] ep 20  loss 0.7333  acc 73.06  F1w 72.92  pF1 69.03  gate a 0.48±0.011 v 0.51±0.009  (9s)
+    [f7] early stop at epoch 20 (no participant-F1 gain for 15 epochs)
+    [f7] BEST ep5  acc 75.13  F1w 75.09  participant-F1 71.97
+
+  --- fold 8/10  train 1640  val 183 ---
+    [f8] ep  1  loss 1.1064  acc 65.03  F1w 65.07  pF1 64.31  gate a 0.50±0.002 v 0.50±0.001  (9s)
+    [f8] ep  2  loss 1.0183  acc 65.03  F1w 64.78  pF1 65.95  gate a 0.49±0.001 v 0.50±0.002  (9s)
+    [f8] ep  3  loss 0.9812  acc 72.13  F1w 71.91  pF1 67.25  gate a 0.50±0.006 v 0.50±0.002  (9s)
+    [f8] ep  4  loss 0.9568  acc 72.68  F1w 72.58  pF1 69.64  gate a 0.50±0.005 v 0.50±0.001  (9s)
+    [f8] ep  5  loss 0.9393  acc 72.68  F1w 72.12  pF1 68.26  gate a 0.49±0.005 v 0.50±0.003  (9s)
+    [f8] ep  6  loss 0.9130  acc 72.13  F1w 71.70  pF1 68.41  gate a 0.49±0.007 v 0.50±0.005  (9s)
+    [f8] ep  7  loss 0.9202  acc 73.22  F1w 73.06  pF1 71.53  gate a 0.50±0.006 v 0.50±0.005  (9s)
+    [f8] ep  8  loss 0.8932  acc 71.58  F1w 71.26  pF1 70.76  gate a 0.49±0.007 v 0.50±0.005  (9s)
+    [f8] ep  9  loss 0.8855  acc 74.86  F1w 74.78  pF1 74.55  gate a 0.49±0.009 v 0.50±0.005  (9s)
+    [f8] ep 10  loss 0.8691  acc 73.22  F1w 73.11  pF1 71.63  gate a 0.49±0.010 v 0.50±0.005  (9s)
+    [f8] ep 11  loss 0.8777  acc 73.22  F1w 73.11  pF1 69.55  gate a 0.49±0.011 v 0.50±0.005  (9s)
+    [f8] ep 12  loss 0.8507  acc 72.68  F1w 72.54  pF1 71.63  gate a 0.49±0.012 v 0.50±0.006  (9s)
+    [f8] ep 13  loss 0.8437  acc 72.68  F1w 72.54  pF1 70.30  gate a 0.49±0.013 v 0.50±0.007  (9s)
+    [f8] ep 14  loss 0.8188  acc 73.22  F1w 73.15  pF1 70.38  gate a 0.49±0.013 v 0.50±0.007  (9s)
+    [f8] ep 15  loss 0.8117  acc 73.77  F1w 73.59  pF1 71.63  gate a 0.49±0.014 v 0.50±0.008  (9s)
+    [f8] ep 16  loss 0.8016  acc 74.32  F1w 74.16  pF1 73.13  gate a 0.49±0.015 v 0.50±0.008  (9s)
+    [f8] ep 17  loss 0.7629  acc 73.22  F1w 73.06  pF1 71.05  gate a 0.49±0.015 v 0.50±0.008  (9s)
+    [f8] ep 18  loss 0.7406  acc 72.68  F1w 72.54  pF1 69.64  gate a 0.49±0.016 v 0.50±0.009  (9s)
+    [f8] ep 19  loss 0.7334  acc 74.32  F1w 74.11  pF1 70.97  gate a 0.49±0.017 v 0.50±0.010  (9s)
+    [f8] ep 20  loss 0.7033  acc 74.32  F1w 74.11  pF1 71.72  gate a 0.49±0.017 v 0.50±0.010  (9s)
+    [f8] ep 21  loss 0.6971  acc 72.13  F1w 71.96  pF1 70.38  gate a 0.49±0.017 v 0.50±0.010  (9s)
+    [f8] ep 22  loss 0.6727  acc 72.13  F1w 71.96  pF1 70.38  gate a 0.49±0.017 v 0.50±0.011  (9s)
+    [f8] ep 23  loss 0.6739  acc 72.13  F1w 71.96  pF1 70.38  gate a 0.49±0.018 v 0.50±0.011  (9s)
+    [f8] ep 24  loss 0.6589  acc 71.58  F1w 71.39  pF1 69.64  gate a 0.49±0.018 v 0.50±0.012  (9s)
+    [f8] early stop at epoch 24 (no participant-F1 gain for 15 epochs)
+    [f8] BEST ep9  acc 74.86  F1w 74.78  participant-F1 74.55
+
+  --- fold 9/10  train 1650  val 173 ---
+    [f9] ep  1  loss 1.1046  acc 70.52  F1w 70.23  pF1 67.76  gate a 0.50±0.002 v 0.50±0.000  (9s)
+    [f9] ep  2  loss 1.0096  acc 76.30  F1w 76.28  pF1 73.02  gate a 0.50±0.001 v 0.51±0.001  (9s)
+    [f9] ep  3  loss 0.9788  acc 77.46  F1w 77.46  pF1 75.63  gate a 0.50±0.003 v 0.51±0.001  (9s)
+    [f9] ep  4  loss 0.9882  acc 78.03  F1w 77.97  pF1 75.39  gate a 0.50±0.004 v 0.51±0.002  (9s)
+    [f9] ep  5  loss 0.9541  acc 77.46  F1w 77.24  pF1 72.85  gate a 0.50±0.005 v 0.51±0.003  (9s)
+    [f9] ep  6  loss 0.9356  acc 78.03  F1w 77.79  pF1 74.28  gate a 0.49±0.006 v 0.51±0.003  (9s)
+    [f9] ep  7  loss 0.9133  acc 77.46  F1w 77.24  pF1 73.64  gate a 0.49±0.006 v 0.51±0.005  (9s)
+    [f9] ep  8  loss 0.9044  acc 78.03  F1w 77.93  pF1 75.29  gate a 0.49±0.008 v 0.51±0.006  (9s)
+    [f9] ep  9  loss 0.8898  acc 78.03  F1w 78.00  pF1 73.99  gate a 0.49±0.008 v 0.51±0.005  (9s)
+    [f9] ep 10  loss 0.8861  acc 77.46  F1w 77.43  pF1 74.08  gate a 0.49±0.007 v 0.51±0.006  (9s)
+    [f9] ep 11  loss 0.8752  acc 77.46  F1w 77.33  pF1 73.12  gate a 0.49±0.007 v 0.51±0.008  (9s)
+    [f9] ep 12  loss 0.8551  acc 73.99  F1w 73.74  pF1 69.36  gate a 0.49±0.008 v 0.51±0.009  (9s)
+    [f9] ep 13  loss 0.8482  acc 78.03  F1w 77.89  pF1 73.76  gate a 0.49±0.010 v 0.51±0.010  (9s)
+    [f9] ep 14  loss 0.8304  acc 79.19  F1w 79.10  pF1 75.95  gate a 0.49±0.012 v 0.51±0.011  (9s)
+    [f9] ep 15  loss 0.8066  acc 78.03  F1w 77.93  pF1 74.53  gate a 0.49±0.012 v 0.51±0.011  (9s)
+    [f9] ep 16  loss 0.8003  acc 79.19  F1w 79.10  pF1 75.95  gate a 0.49±0.013 v 0.51±0.012  (9s)
+    [f9] ep 17  loss 0.7869  acc 79.77  F1w 79.66  pF1 77.25  gate a 0.49±0.014 v 0.51±0.012  (9s)
+    [f9] ep 18  loss 0.7563  acc 78.61  F1w 78.53  pF1 75.95  gate a 0.49±0.014 v 0.51±0.012  (9s)
+    [f9] ep 19  loss 0.7483  acc 78.61  F1w 78.56  pF1 75.29  gate a 0.49±0.014 v 0.51±0.012  (9s)
+    [f9] ep 20  loss 0.7445  acc 79.77  F1w 79.72  pF1 77.46  gate a 0.50±0.015 v 0.51±0.012  (9s)
+    [f9] ep 21  loss 0.7142  acc 80.92  F1w 80.85  pF1 78.12  gate a 0.49±0.015 v 0.51±0.012  (9s)
+    [f9] ep 22  loss 0.6881  acc 79.19  F1w 79.06  pF1 75.83  gate a 0.49±0.014 v 0.51±0.012  (9s)
+    [f9] ep 23  loss 0.6724  acc 79.19  F1w 79.10  pF1 76.60  gate a 0.50±0.014 v 0.51±0.013  (9s)
+    [f9] ep 24  loss 0.6716  acc 78.03  F1w 77.93  pF1 75.83  gate a 0.50±0.014 v 0.51±0.013  (9s)
+    [f9] ep 25  loss 0.6572  acc 78.61  F1w 78.53  pF1 76.60  gate a 0.50±0.014 v 0.51±0.014  (9s)
+    [f9] ep 26  loss 0.6667  acc 78.61  F1w 78.53  pF1 76.60  gate a 0.50±0.014 v 0.51±0.014  (9s)
+    [f9] ep 27  loss 0.6411  acc 77.46  F1w 77.37  pF1 75.95  gate a 0.50±0.014 v 0.51±0.014  (9s)
+    [f9] ep 28  loss 0.6392  acc 77.46  F1w 77.40  pF1 74.53  gate a 0.50±0.014 v 0.51±0.014  (9s)
+    [f9] ep 29  loss 0.6327  acc 76.88  F1w 76.81  pF1 73.76  gate a 0.50±0.014 v 0.51±0.014  (9s)
+    [f9] ep 30  loss 0.6460  acc 77.46  F1w 77.37  pF1 74.41  gate a 0.50±0.015 v 0.51±0.014  (9s)
+    [f9] BEST ep21  acc 80.92  F1w 80.85  participant-F1 78.12
+
+  --- fold 10/10  train 1640  val 183 ---
+    [f10] ep  1  loss 1.1087  acc 71.58  F1w 71.58  pF1 72.30  gate a 0.50±0.003 v 0.50±0.001  (9s)
+    [f10] ep  2  loss 1.0271  acc 70.49  F1w 70.15  pF1 70.18  gate a 0.51±0.004 v 0.50±0.002  (9s)
+    [f10] ep  3  loss 1.0050  acc 73.77  F1w 73.70  pF1 75.00  gate a 0.50±0.004 v 0.51±0.001  (9s)
+    [f10] ep  4  loss 0.9633  acc 74.32  F1w 74.30  pF1 75.67  gate a 0.50±0.004 v 0.51±0.002  (9s)
+    [f10] ep  5  loss 0.9466  acc 75.41  F1w 75.36  pF1 75.68  gate a 0.50±0.005 v 0.50±0.003  (9s)
+    [f10] ep  6  loss 0.9224  acc 71.04  F1w 71.02  pF1 72.30  gate a 0.50±0.004 v 0.50±0.004  (9s)
+    [f10] ep  7  loss 0.9252  acc 72.68  F1w 72.64  pF1 73.50  gate a 0.49±0.005 v 0.50±0.005  (9s)
+    [f10] ep  8  loss 0.9061  acc 74.32  F1w 74.32  pF1 74.25  gate a 0.49±0.006 v 0.50±0.006  (9s)
+    [f10] ep  9  loss 0.9068  acc 75.96  F1w 75.95  pF1 76.30  gate a 0.49±0.005 v 0.50±0.006  (9s)
+    [f10] ep 10  loss 0.8756  acc 74.86  F1w 74.86  pF1 76.32  gate a 0.49±0.005 v 0.50±0.007  (9s)
+    [f10] ep 11  loss 0.8631  acc 73.22  F1w 73.20  pF1 73.55  gate a 0.49±0.006 v 0.51±0.007  (9s)
+    [f10] ep 12  loss 0.8528  acc 71.58  F1w 71.53  pF1 71.43  gate a 0.49±0.006 v 0.51±0.007  (9s)
+    [f10] ep 13  loss 0.8468  acc 73.77  F1w 73.69  pF1 75.46  gate a 0.49±0.006 v 0.51±0.007  (9s)
+    [f10] ep 14  loss 0.8289  acc 72.68  F1w 72.64  pF1 74.21  gate a 0.49±0.007 v 0.51±0.007  (9s)
+    [f10] ep 15  loss 0.8097  acc 72.13  F1w 72.11  pF1 72.89  gate a 0.49±0.007 v 0.51±0.008  (9s)
+    [f10] ep 16  loss 0.7668  acc 71.58  F1w 71.55  pF1 72.19  gate a 0.48±0.008 v 0.51±0.008  (9s)
+    [f10] ep 17  loss 0.7703  acc 72.68  F1w 72.66  pF1 73.59  gate a 0.48±0.008 v 0.51±0.008  (9s)
+    [f10] ep 18  loss 0.7664  acc 73.22  F1w 73.22  pF1 74.28  gate a 0.48±0.008 v 0.51±0.007  (9s)
+    [f10] ep 19  loss 0.7379  acc 72.68  F1w 72.66  pF1 72.93  gate a 0.48±0.009 v 0.51±0.007  (9s)
+    [f10] ep 20  loss 0.7282  acc 74.32  F1w 74.32  pF1 73.62  gate a 0.48±0.009 v 0.51±0.007  (9s)
+    [f10] ep 21  loss 0.7038  acc 71.58  F1w 71.57  pF1 72.27  gate a 0.48±0.010 v 0.51±0.007  (9s)
+    [f10] ep 22  loss 0.7018  acc 71.58  F1w 71.57  pF1 72.27  gate a 0.48±0.010 v 0.51±0.007  (9s)
+    [f10] ep 23  loss 0.6893  acc 73.22  F1w 73.22  pF1 73.62  gate a 0.48±0.011 v 0.51±0.007  (9s)
+    [f10] ep 24  loss 0.6807  acc 73.22  F1w 73.22  pF1 73.62  gate a 0.48±0.011 v 0.51±0.007  (9s)
+    [f10] ep 25  loss 0.6805  acc 73.22  F1w 73.22  pF1 73.62  gate a 0.48±0.012 v 0.51±0.008  (9s)
+    [f10] early stop at epoch 25 (no participant-F1 gain for 15 epochs)
+    [f10] BEST ep10  acc 74.86  F1w 74.86  participant-F1 76.32
+
+  --- participant: per-fold ---
+  fold     acc    prec     rec     F1w   F1mac     pF1   ep
+     1   72.04   73.19   72.04   72.32   71.39   73.86   21
+     2   78.49   78.48   78.49   78.46   78.36   77.93    9
+     3   76.70   76.71   76.70   76.71   76.70   73.35   13
+     4   74.73   75.63   74.73   74.54   74.57   72.39    9
+     5   75.69   75.69   75.69   75.69   75.52   76.48    5
+     6   72.63   72.66   72.63   72.24   71.61   70.48    4
+     7   75.13   75.31   75.13   75.09   75.10   71.97    5
+     8   74.86   74.85   74.86   74.78   74.59   74.55    9
+     9   80.92   81.05   80.92   80.85   80.76   78.12   21
+    10   74.86   74.93   74.86   74.86   74.86   76.32   10
+  MEAN   75.61   75.85   75.61   75.55   75.35   74.54
+   STD    2.48    2.33    2.48    2.48    2.67    2.47
+
+  --- participant: pooled out-of-fold (all 1823 predictions) ---
+    accuracy                   75.53
+    precision_weighted         75.65
+    recall_weighted            75.53
+    f1_weighted                75.50
+    f1_macro                   75.50
+    participant_f1_macro       74.70
+    participant_accuracy       74.92
+    confusion [[TN,FP],[FN,TP]]  [[724, 191], [255, 653]]
+
+  --- participant vs published ---
+    MDDformer   acc 76.88 / F1 76.85   (sample-level StratifiedKFold)
+    LMTformer   F1 82.74
+    ours        acc 75.61 / F1 75.55   (delta acc -1.27, F1 -1.30)
+
+==============================================================================
+PROTOCOL: mddformer
+==============================================================================
+
+  participant-leakage check per fold:
+  fold   train    val  shared_ppl  contam_val  contam%  val_pos
+     1    1640    183          59          60    32.79   0.4973
+     2    1640    183          59          60    32.79   0.4973
+     3    1640    183          53          56     30.6   0.4973
+     4    1641    182          51          53    29.12      0.5
+     5    1641    182          52          55    30.22      0.5
+     6    1641    182          53          58    31.87      0.5
+     7    1641    182          52          52    28.57      0.5
+     8    1641    182          51          53    29.12      0.5
+     9    1641    182          52          54    29.67   0.4945
+    10    1641    182          52          58    31.87   0.4945
+  TOTAL contaminated validation samples: 559 / 1823  (30.66%)
+  -> MDDformer's own protocol; leakage REPRODUCED, not fixed, so the
+     comparison to their 76.88% stays apples-to-apples.
+
+  --- fold 1/10  train 1640  val 183 ---
+    [f1] ep  1  loss 1.1065  acc 71.04  F1w 70.21  pF1 70.91  gate a 0.50±0.001 v 0.50±0.002  (9s)
+    [f1] ep  2  loss 1.0247  acc 73.22  F1w 72.81  pF1 73.53  gate a 0.50±0.002 v 0.50±0.003  (9s)
+    [f1] ep  3  loss 1.0056  acc 73.22  F1w 73.22  pF1 73.88  gate a 0.49±0.003 v 0.50±0.004  (9s)
+    [f1] ep  4  loss 0.9468  acc 78.69  F1w 78.68  pF1 78.88  gate a 0.49±0.002 v 0.50±0.004  (9s)
+    [f1] ep  5  loss 0.9497  acc 78.14  F1w 78.11  pF1 78.87  gate a 0.49±0.003 v 0.50±0.004  (9s)
+    [f1] ep  6  loss 0.9369  acc 79.23  F1w 79.23  pF1 79.44  gate a 0.49±0.003 v 0.50±0.003  (9s)
+    [f1] ep  7  loss 0.9295  acc 79.23  F1w 79.23  pF1 79.44  gate a 0.49±0.004 v 0.50±0.005  (9s)
+    [f1] ep  8  loss 0.9211  acc 76.50  F1w 76.44  pF1 76.59  gate a 0.49±0.005 v 0.50±0.006  (9s)
+    [f1] ep  9  loss 0.9178  acc 78.69  F1w 78.67  pF1 78.87  gate a 0.48±0.006 v 0.50±0.008  (9s)
+    [f1] ep 10  loss 0.8894  acc 78.14  F1w 78.11  pF1 78.30  gate a 0.48±0.006 v 0.50±0.009  (9s)
+    [f1] ep 11  loss 0.8736  acc 78.14  F1w 78.11  pF1 78.30  gate a 0.48±0.006 v 0.50±0.009  (9s)
+    [f1] ep 12  loss 0.8495  acc 78.14  F1w 78.11  pF1 78.30  gate a 0.48±0.006 v 0.50±0.009  (9s)
+    [f1] ep 13  loss 0.8426  acc 78.69  F1w 78.69  pF1 78.89  gate a 0.48±0.007 v 0.50±0.010  (9s)
+    [f1] ep 14  loss 0.8281  acc 78.14  F1w 78.14  pF1 78.33  gate a 0.48±0.007 v 0.50±0.011  (9s)
+    [f1] ep 15  loss 0.7994  acc 78.69  F1w 78.69  pF1 78.89  gate a 0.48±0.008 v 0.50±0.011  (9s)
+    [f1] ep 16  loss 0.7841  acc 78.14  F1w 78.14  pF1 78.33  gate a 0.48±0.008 v 0.50±0.011  (9s)
+    [f1] ep 17  loss 0.7582  acc 75.41  F1w 75.38  pF1 75.53  gate a 0.48±0.009 v 0.50±0.010  (9s)
+    [f1] ep 18  loss 0.7293  acc 75.41  F1w 75.38  pF1 75.53  gate a 0.48±0.010 v 0.50±0.010  (9s)
+    [f1] ep 19  loss 0.7171  acc 77.05  F1w 77.03  pF1 77.20  gate a 0.48±0.011 v 0.50±0.010  (9s)
+    [f1] ep 20  loss 0.6920  acc 75.96  F1w 75.92  pF1 76.07  gate a 0.48±0.012 v 0.50±0.010  (9s)
+    [f1] ep 21  loss 0.6795  acc 74.86  F1w 74.82  pF1 74.96  gate a 0.48±0.012 v 0.50±0.009  (9s)
+    [f1] ep 22  loss 0.6650  acc 73.22  F1w 73.17  pF1 73.85  gate a 0.48±0.013 v 0.50±0.009  (9s)
+    [f1] early stop at epoch 22 (no participant-F1 gain for 15 epochs)
+    [f1] BEST ep7  acc 79.23  F1w 79.23  participant-F1 79.44
+
+  --- fold 2/10  train 1640  val 183 ---
+    [f2] ep  1  loss 1.1043  acc 70.49  F1w 70.28  pF1 71.12  gate a 0.50±0.001 v 0.50±0.001  (9s)
+    [f2] ep  2  loss 1.0395  acc 69.95  F1w 69.85  pF1 70.66  gate a 0.51±0.001 v 0.50±0.001  (9s)
+    [f2] ep  3  loss 0.9792  acc 68.85  F1w 68.85  pF1 69.05  gate a 0.51±0.002 v 0.50±0.001  (9s)
+    [f2] ep  4  loss 0.9612  acc 70.49  F1w 70.39  pF1 71.16  gate a 0.50±0.002 v 0.50±0.003  (9s)
+    [f2] ep  5  loss 0.9314  acc 71.04  F1w 70.99  pF1 71.77  gate a 0.50±0.002 v 0.50±0.002  (9s)
+    [f2] ep  6  loss 0.9367  acc 72.68  F1w 72.64  pF1 73.44  gate a 0.50±0.002 v 0.50±0.003  (9s)
+    [f2] ep  7  loss 0.9192  acc 71.04  F1w 71.01  pF1 71.79  gate a 0.50±0.002 v 0.50±0.003  (9s)
+    [f2] ep  8  loss 0.8961  acc 71.04  F1w 70.99  pF1 71.77  gate a 0.50±0.002 v 0.50±0.002  (9s)
+    [f2] ep  9  loss 0.8999  acc 69.95  F1w 69.86  pF1 70.63  gate a 0.50±0.002 v 0.50±0.003  (9s)
+    [f2] ep 10  loss 0.8769  acc 71.04  F1w 71.01  pF1 72.33  gate a 0.50±0.003 v 0.50±0.004  (9s)
+    [f2] ep 11  loss 0.8767  acc 68.85  F1w 68.80  pF1 69.55  gate a 0.50±0.003 v 0.50±0.004  (9s)
+    [f2] ep 12  loss 0.8487  acc 69.40  F1w 69.38  pF1 70.14  gate a 0.50±0.004 v 0.50±0.005  (9s)
+    [f2] ep 13  loss 0.8353  acc 68.85  F1w 68.80  pF1 69.55  gate a 0.50±0.004 v 0.50±0.005  (9s)
+    [f2] ep 14  loss 0.8236  acc 70.49  F1w 70.45  pF1 71.23  gate a 0.50±0.004 v 0.49±0.006  (9s)
+    [f2] ep 15  loss 0.8039  acc 71.58  F1w 71.57  pF1 72.35  gate a 0.50±0.005 v 0.49±0.007  (9s)
+    [f2] ep 16  loss 0.7781  acc 72.68  F1w 72.67  pF1 73.47  gate a 0.50±0.005 v 0.49±0.008  (9s)
+    [f2] ep 17  loss 0.7716  acc 70.49  F1w 70.49  pF1 71.81  gate a 0.50±0.005 v 0.49±0.008  (9s)
+    [f2] ep 18  loss 0.7359  acc 71.58  F1w 71.58  pF1 72.91  gate a 0.50±0.005 v 0.49±0.008  (9s)
+    [f2] ep 19  loss 0.7227  acc 71.04  F1w 71.03  pF1 72.37  gate a 0.50±0.005 v 0.49±0.008  (9s)
+    [f2] ep 20  loss 0.6899  acc 71.04  F1w 71.04  pF1 71.82  gate a 0.50±0.005 v 0.49±0.009  (9s)
+    [f2] ep 21  loss 0.6929  acc 70.49  F1w 70.48  pF1 71.27  gate a 0.50±0.005 v 0.49±0.009  (9s)
+    [f2] ep 22  loss 0.6698  acc 72.68  F1w 72.68  pF1 73.47  gate a 0.50±0.005 v 0.49±0.009  (8s)
+    [f2] ep 23  loss 0.6493  acc 72.13  F1w 72.13  pF1 72.93  gate a 0.50±0.005 v 0.49±0.010  (9s)
+    [f2] ep 24  loss 0.6459  acc 69.95  F1w 69.94  pF1 70.72  gate a 0.50±0.005 v 0.49±0.010  (9s)
+    [f2] ep 25  loss 0.6226  acc 68.85  F1w 68.85  pF1 69.61  gate a 0.50±0.006 v 0.49±0.010  (8s)
+    [f2] ep 26  loss 0.6275  acc 68.31  F1w 68.30  pF1 69.04  gate a 0.50±0.006 v 0.49±0.010  (9s)
+    [f2] ep 27  loss 0.6172  acc 67.76  F1w 67.76  pF1 68.49  gate a 0.50±0.006 v 0.49±0.010  (9s)
+    [f2] ep 28  loss 0.6278  acc 67.76  F1w 67.75  pF1 68.47  gate a 0.50±0.006 v 0.49±0.010  (9s)
+    [f2] ep 29  loss 0.6086  acc 68.31  F1w 68.29  pF1 69.01  gate a 0.50±0.006 v 0.49±0.010  (9s)
+    [f2] ep 30  loss 0.6178  acc 67.76  F1w 67.73  pF1 68.45  gate a 0.50±0.006 v 0.49±0.010  (8s)
+    [f2] BEST ep16  acc 72.68  F1w 72.67  participant-F1 73.47
+
+  --- fold 3/10  train 1640  val 183 ---
+    [f3] ep  1  loss 1.1009  acc 65.03  F1w 64.98  pF1 64.18  gate a 0.50±0.001 v 0.51±0.001  (8s)
+    [f3] ep  2  loss 1.0174  acc 66.12  F1w 66.08  pF1 66.47  gate a 0.49±0.001 v 0.51±0.001  (7s)
+    [f3] ep  3  loss 0.9796  acc 70.49  F1w 70.39  pF1 69.81  gate a 0.49±0.001 v 0.51±0.001  (7s)
+    [f3] ep  4  loss 0.9799  acc 66.67  F1w 66.61  pF1 65.87  gate a 0.49±0.006 v 0.51±0.006  (7s)
+    [f3] ep  5  loss 0.9362  acc 72.68  F1w 72.64  pF1 72.14  gate a 0.48±0.009 v 0.51±0.005  (7s)
+    [f3] ep  6  loss 0.9308  acc 71.04  F1w 71.01  pF1 71.01  gate a 0.48±0.013 v 0.51±0.006  (7s)
+    [f3] ep  7  loss 0.9190  acc 71.04  F1w 71.04  pF1 70.45  gate a 0.48±0.012 v 0.51±0.008  (7s)
+    [f3] ep  8  loss 0.9164  acc 72.13  F1w 72.13  pF1 72.16  gate a 0.48±0.013 v 0.51±0.008  (7s)
+    [f3] ep  9  loss 0.8938  acc 70.49  F1w 70.49  pF1 70.44  gate a 0.48±0.010 v 0.51±0.007  (7s)
+    [f3] ep 10  loss 0.8915  acc 70.49  F1w 70.49  pF1 70.45  gate a 0.48±0.010 v 0.50±0.006  (7s)
+    [f3] ep 11  loss 0.8724  acc 71.04  F1w 71.04  pF1 71.02  gate a 0.48±0.011 v 0.50±0.007  (7s)
+    [f3] ep 12  loss 0.8535  acc 71.58  F1w 71.58  pF1 71.58  gate a 0.48±0.012 v 0.50±0.009  (7s)
+    [f3] ep 13  loss 0.8511  acc 72.13  F1w 72.13  pF1 72.16  gate a 0.48±0.012 v 0.50±0.010  (7s)
+    [f3] ep 14  loss 0.8367  acc 72.13  F1w 72.13  pF1 72.15  gate a 0.48±0.012 v 0.50±0.011  (7s)
+    [f3] ep 15  loss 0.8083  acc 71.04  F1w 71.04  pF1 71.02  gate a 0.48±0.012 v 0.50±0.011  (7s)
+    [f3] ep 16  loss 0.7987  acc 72.13  F1w 72.12  pF1 72.16  gate a 0.49±0.012 v 0.51±0.013  (7s)
+    [f3] ep 17  loss 0.7782  acc 71.04  F1w 71.03  pF1 71.02  gate a 0.49±0.012 v 0.51±0.014  (7s)
+    [f3] ep 18  loss 0.7759  acc 71.58  F1w 71.55  pF1 71.58  gate a 0.49±0.012 v 0.51±0.014  (7s)
+    [f3] ep 19  loss 0.7487  acc 70.49  F1w 70.45  pF1 70.44  gate a 0.49±0.012 v 0.50±0.015  (7s)
+    [f3] ep 20  loss 0.7379  acc 69.95  F1w 69.92  pF1 69.88  gate a 0.49±0.012 v 0.50±0.015  (7s)
+    [f3] ep 21  loss 0.7064  acc 70.49  F1w 70.45  pF1 70.44  gate a 0.49±0.012 v 0.50±0.015  (7s)
+    [f3] ep 22  loss 0.7031  acc 70.49  F1w 70.45  pF1 70.44  gate a 0.49±0.011 v 0.50±0.015  (7s)
+    [f3] ep 23  loss 0.6827  acc 69.95  F1w 69.90  pF1 69.86  gate a 0.49±0.011 v 0.50±0.015  (7s)
+    [f3] early stop at epoch 23 (no participant-F1 gain for 15 epochs)
+    [f3] BEST ep8  acc 72.13  F1w 72.13  participant-F1 72.16
+
+  --- fold 4/10  train 1641  val 182 ---
+    [f4] ep  1  loss 1.1042  acc 75.27  F1w 75.26  pF1 74.72  gate a 0.50±0.001 v 0.50±0.001  (8s)
+    [f4] ep  2  loss 1.0115  acc 73.63  F1w 73.47  pF1 72.95  gate a 0.49±0.002 v 0.49±0.002  (7s)
+    [f4] ep  3  loss 1.0078  acc 75.27  F1w 75.27  pF1 74.68  gate a 0.49±0.003 v 0.49±0.003  (7s)
+    [f4] ep  4  loss 0.9901  acc 77.47  F1w 77.36  pF1 77.35  gate a 0.50±0.006 v 0.50±0.002  (7s)
+    [f4] ep  5  loss 0.9459  acc 77.47  F1w 77.42  pF1 76.84  gate a 0.49±0.006 v 0.50±0.001  (7s)
+    [f4] ep  6  loss 0.9473  acc 73.08  F1w 72.94  pF1 73.41  gate a 0.49±0.007 v 0.50±0.002  (7s)
+    [f4] ep  7  loss 0.9374  acc 74.73  F1w 74.68  pF1 75.20  gate a 0.49±0.008 v 0.50±0.003  (7s)
+    [f4] ep  8  loss 0.9250  acc 75.82  F1w 75.78  pF1 75.20  gate a 0.49±0.009 v 0.50±0.003  (7s)
+    [f4] ep  9  loss 0.8866  acc 73.63  F1w 73.47  pF1 73.95  gate a 0.49±0.009 v 0.50±0.002  (7s)
+    [f4] ep 10  loss 0.8825  acc 73.63  F1w 73.51  pF1 74.00  gate a 0.49±0.011 v 0.50±0.002  (7s)
+    [f4] ep 11  loss 0.8671  acc 75.27  F1w 75.21  pF1 75.75  gate a 0.49±0.011 v 0.50±0.002  (7s)
+    [f4] ep 12  loss 0.8626  acc 74.73  F1w 74.65  pF1 75.17  gate a 0.49±0.011 v 0.50±0.003  (7s)
+    [f4] ep 13  loss 0.8304  acc 75.27  F1w 75.24  pF1 75.78  gate a 0.49±0.011 v 0.50±0.003  (7s)
+    [f4] ep 14  loss 0.8246  acc 74.18  F1w 74.14  pF1 75.23  gate a 0.49±0.011 v 0.50±0.004  (7s)
+    [f4] ep 15  loss 0.8012  acc 75.82  F1w 75.75  pF1 75.71  gate a 0.49±0.011 v 0.50±0.004  (7s)
+    [f4] ep 16  loss 0.7822  acc 74.18  F1w 74.14  pF1 74.08  gate a 0.49±0.012 v 0.50±0.005  (7s)
+    [f4] ep 17  loss 0.7824  acc 75.82  F1w 75.78  pF1 75.75  gate a 0.49±0.013 v 0.50±0.005  (7s)
+    [f4] ep 18  loss 0.7689  acc 74.73  F1w 74.65  pF1 75.71  gate a 0.49±0.014 v 0.50±0.005  (7s)
+    [f4] ep 19  loss 0.7523  acc 74.73  F1w 74.61  pF1 75.67  gate a 0.48±0.015 v 0.50±0.005  (7s)
+    [f4] early stop at epoch 19 (no participant-F1 gain for 15 epochs)
+    [f4] BEST ep4  acc 77.47  F1w 77.36  participant-F1 77.35
+
+  --- fold 5/10  train 1641  val 182 ---
+    [f5] ep  1  loss 1.0974  acc 71.98  F1w 71.98  pF1 71.84  gate a 0.50±0.001 v 0.50±0.003  (8s)
+    [f5] ep  2  loss 1.0194  acc 71.43  F1w 71.37  pF1 70.64  gate a 0.50±0.002 v 0.50±0.001  (7s)
+    [f5] ep  3  loss 1.0009  acc 74.18  F1w 74.04  pF1 73.99  gate a 0.50±0.001 v 0.50±0.004  (7s)
+    [f5] ep  4  loss 0.9711  acc 74.73  F1w 74.53  pF1 73.89  gate a 0.49±0.002 v 0.50±0.005  (7s)
+    [f5] ep  5  loss 0.9593  acc 75.27  F1w 75.00  pF1 75.54  gate a 0.49±0.005 v 0.51±0.008  (7s)
+    [f5] ep  6  loss 0.9457  acc 76.92  F1w 76.79  pF1 76.26  gate a 0.49±0.005 v 0.50±0.009  (7s)
+    [f5] ep  7  loss 0.9185  acc 75.82  F1w 75.64  pF1 75.05  gate a 0.48±0.006 v 0.51±0.011  (7s)
+    [f5] ep  8  loss 0.9111  acc 78.02  F1w 77.80  pF1 77.32  gate a 0.48±0.006 v 0.51±0.013  (7s)
+    [f5] ep  9  loss 0.9063  acc 75.27  F1w 75.06  pF1 74.44  gate a 0.48±0.009 v 0.51±0.016  (7s)
+    [f5] ep 10  loss 0.8741  acc 75.82  F1w 75.59  pF1 75.60  gate a 0.48±0.009 v 0.51±0.017  (7s)
+    [f5] ep 11  loss 0.8830  acc 74.18  F1w 73.83  pF1 73.13  gate a 0.48±0.010 v 0.50±0.017  (7s)
+    [f5] ep 12  loss 0.8522  acc 75.82  F1w 75.47  pF1 74.92  gate a 0.48±0.011 v 0.50±0.016  (7s)
+    [f5] ep 13  loss 0.8414  acc 75.82  F1w 75.59  pF1 74.99  gate a 0.48±0.010 v 0.50±0.015  (7s)
+    [f5] ep 14  loss 0.8221  acc 76.92  F1w 76.64  pF1 76.15  gate a 0.48±0.009 v 0.50±0.015  (7s)
+    [f5] ep 15  loss 0.8352  acc 78.57  F1w 78.28  pF1 77.25  gate a 0.48±0.009 v 0.50±0.015  (7s)
+    [f5] ep 16  loss 0.7998  acc 76.92  F1w 76.64  pF1 75.54  gate a 0.48±0.009 v 0.50±0.014  (7s)
+    [f5] ep 17  loss 0.7923  acc 79.67  F1w 79.45  pF1 78.48  gate a 0.48±0.010 v 0.50±0.014  (7s)
+    [f5] ep 18  loss 0.7700  acc 80.22  F1w 80.02  pF1 79.09  gate a 0.48±0.010 v 0.50±0.014  (7s)
+    [f5] ep 19  loss 0.7594  acc 79.12  F1w 78.91  pF1 78.53  gate a 0.48±0.010 v 0.50±0.014  (7s)
+    [f5] ep 20  loss 0.7324  acc 78.02  F1w 77.75  pF1 77.92  gate a 0.48±0.011 v 0.50±0.015  (7s)
+    [f5] ep 21  loss 0.7435  acc 78.02  F1w 77.80  pF1 77.37  gate a 0.48±0.011 v 0.50±0.015  (7s)
+    [f5] ep 22  loss 0.7056  acc 78.02  F1w 77.89  pF1 76.86  gate a 0.48±0.011 v 0.50±0.016  (7s)
+    [f5] ep 23  loss 0.6903  acc 77.47  F1w 77.36  pF1 76.30  gate a 0.48±0.011 v 0.50±0.016  (7s)
+    [f5] ep 24  loss 0.6835  acc 76.37  F1w 76.29  pF1 75.19  gate a 0.48±0.011 v 0.50±0.017  (7s)
+    [f5] ep 25  loss 0.6797  acc 76.37  F1w 76.32  pF1 75.22  gate a 0.48±0.011 v 0.50±0.017  (7s)
+    [f5] ep 26  loss 0.6618  acc 75.27  F1w 75.18  pF1 74.03  gate a 0.48±0.011 v 0.50±0.018  (7s)
+    [f5] ep 27  loss 0.6631  acc 73.63  F1w 73.55  pF1 72.88  gate a 0.48±0.011 v 0.50±0.018  (7s)
+    [f5] ep 28  loss 0.6484  acc 74.18  F1w 74.11  pF1 73.48  gate a 0.48±0.011 v 0.50±0.018  (7s)
+    [f5] ep 29  loss 0.6423  acc 74.18  F1w 74.11  pF1 73.48  gate a 0.48±0.011 v 0.50±0.018  (7s)
+    [f5] ep 30  loss 0.6476  acc 74.18  F1w 74.11  pF1 73.48  gate a 0.48±0.011 v 0.50±0.018  (7s)
+    [f5] BEST ep18  acc 80.22  F1w 80.02  participant-F1 79.09
+
+  --- fold 6/10  train 1641  val 182 ---
+    [f6] ep  1  loss 1.1184  acc 69.78  F1w 69.10  pF1 69.03  gate a 0.50±0.001 v 0.50±0.002  (8s)
+    [f6] ep  2  loss 1.0299  acc 73.08  F1w 72.94  pF1 73.02  gate a 0.50±0.002 v 0.50±0.004  (7s)
+    [f6] ep  3  loss 0.9840  acc 73.08  F1w 73.06  pF1 72.55  gate a 0.50±0.003 v 0.50±0.004  (7s)
+    [f6] ep  4  loss 0.9836  acc 74.73  F1w 74.73  pF1 73.71  gate a 0.50±0.004 v 0.50±0.005  (7s)
+    [f6] ep  5  loss 0.9404  acc 75.27  F1w 75.15  pF1 74.72  gate a 0.50±0.003 v 0.50±0.006  (7s)
+    [f6] ep  6  loss 0.9279  acc 75.82  F1w 75.78  pF1 75.38  gate a 0.50±0.003 v 0.50±0.006  (7s)
+    [f6] ep  7  loss 0.9198  acc 76.92  F1w 76.90  pF1 77.11  gate a 0.50±0.003 v 0.50±0.006  (7s)
+    [f6] ep  8  loss 0.9107  acc 78.02  F1w 77.96  pF1 77.64  gate a 0.50±0.004 v 0.50±0.007  (7s)
+    [f6] ep  9  loss 0.8904  acc 78.57  F1w 78.49  pF1 78.20  gate a 0.50±0.004 v 0.50±0.008  (7s)
+    [f6] ep 10  loss 0.8849  acc 78.57  F1w 78.49  pF1 77.64  gate a 0.50±0.005 v 0.50±0.009  (7s)
+    [f6] ep 11  loss 0.8611  acc 78.02  F1w 77.93  pF1 77.05  gate a 0.50±0.006 v 0.50±0.008  (7s)
+    [f6] ep 12  loss 0.8662  acc 78.57  F1w 78.49  pF1 78.20  gate a 0.49±0.009 v 0.50±0.007  (7s)
+    [f6] ep 13  loss 0.8665  acc 76.37  F1w 76.29  pF1 75.35  gate a 0.49±0.011 v 0.50±0.007  (7s)
+    [f6] ep 14  loss 0.8289  acc 73.63  F1w 73.55  pF1 72.50  gate a 0.49±0.011 v 0.51±0.008  (7s)
+    [f6] ep 15  loss 0.8054  acc 73.63  F1w 73.58  pF1 73.09  gate a 0.49±0.011 v 0.51±0.008  (7s)
+    [f6] ep 16  loss 0.7854  acc 73.63  F1w 73.58  pF1 73.09  gate a 0.49±0.013 v 0.51±0.010  (7s)
+    [f6] ep 17  loss 0.7842  acc 73.08  F1w 73.01  pF1 72.50  gate a 0.49±0.014 v 0.51±0.010  (7s)
+    [f6] ep 18  loss 0.7519  acc 73.08  F1w 73.04  pF1 73.09  gate a 0.49±0.014 v 0.51±0.011  (7s)
+    [f6] ep 19  loss 0.7621  acc 74.18  F1w 74.16  pF1 74.26  gate a 0.49±0.016 v 0.51±0.011  (7s)
+    [f6] ep 20  loss 0.7333  acc 72.53  F1w 72.50  pF1 72.53  gate a 0.49±0.017 v 0.51±0.012  (7s)
+    [f6] ep 21  loss 0.7227  acc 73.08  F1w 73.06  pF1 73.11  gate a 0.49±0.018 v 0.51±0.012  (7s)
+    [f6] ep 22  loss 0.7035  acc 74.73  F1w 74.71  pF1 74.27  gate a 0.49±0.018 v 0.51±0.012  (7s)
+    [f6] ep 23  loss 0.7128  acc 75.82  F1w 75.80  pF1 74.84  gate a 0.49±0.019 v 0.51±0.013  (7s)
+    [f6] ep 24  loss 0.6882  acc 76.37  F1w 76.36  pF1 75.42  gate a 0.49±0.020 v 0.51±0.013  (7s)
+    [f6] early stop at epoch 24 (no participant-F1 gain for 15 epochs)
+    [f6] BEST ep9  acc 78.57  F1w 78.49  participant-F1 78.20
+
+  --- fold 7/10  train 1641  val 182 ---
+    [f7] ep  1  loss 1.0990  acc 76.37  F1w 76.37  pF1 76.97  gate a 0.50±0.001 v 0.51±0.001  (8s)
+    [f7] ep  2  loss 1.0457  acc 78.57  F1w 78.22  pF1 77.78  gate a 0.50±0.002 v 0.50±0.001  (7s)
+    [f7] ep  3  loss 1.0138  acc 76.37  F1w 76.36  pF1 76.39  gate a 0.50±0.003 v 0.50±0.001  (7s)
+    [f7] ep  4  loss 0.9994  acc 78.57  F1w 78.49  pF1 78.58  gate a 0.49±0.005 v 0.51±0.001  (7s)
+    [f7] ep  5  loss 0.9627  acc 77.47  F1w 77.44  pF1 77.50  gate a 0.49±0.008 v 0.50±0.002  (7s)
+    [f7] ep  6  loss 0.9318  acc 78.57  F1w 78.54  pF1 78.63  gate a 0.49±0.009 v 0.50±0.003  (7s)
+    [f7] ep  7  loss 0.9344  acc 81.87  F1w 81.87  pF1 82.02  gate a 0.49±0.010 v 0.51±0.005  (7s)
+    [f7] ep  8  loss 0.9098  acc 80.77  F1w 80.74  pF1 80.88  gate a 0.49±0.010 v 0.51±0.004  (7s)
+    [f7] ep  9  loss 0.8957  acc 79.12  F1w 79.11  pF1 79.21  gate a 0.49±0.011 v 0.51±0.003  (7s)
+    [f7] ep 10  loss 0.8983  acc 77.47  F1w 77.47  pF1 77.53  gate a 0.49±0.011 v 0.51±0.004  (7s)
+    [f7] ep 11  loss 0.8713  acc 76.92  F1w 76.90  pF1 76.95  gate a 0.49±0.011 v 0.51±0.005  (7s)
+    [f7] ep 12  loss 0.8613  acc 75.82  F1w 75.80  pF1 75.82  gate a 0.49±0.012 v 0.51±0.006  (7s)
+    [f7] ep 13  loss 0.8471  acc 76.37  F1w 76.34  pF1 76.38  gate a 0.49±0.013 v 0.51±0.006  (7s)
+    [f7] ep 14  loss 0.8487  acc 75.82  F1w 75.75  pF1 75.78  gate a 0.49±0.014 v 0.51±0.007  (7s)
+    [f7] ep 15  loss 0.8235  acc 75.27  F1w 75.24  pF1 75.25  gate a 0.49±0.014 v 0.51±0.007  (7s)
+    [f7] ep 16  loss 0.7980  acc 76.37  F1w 76.37  pF1 76.40  gate a 0.49±0.013 v 0.51±0.007  (7s)
+    [f7] ep 17  loss 0.7748  acc 75.82  F1w 75.80  pF1 75.82  gate a 0.49±0.013 v 0.51±0.008  (7s)
+    [f7] ep 18  loss 0.7637  acc 74.73  F1w 74.70  pF1 74.70  gate a 0.49±0.014 v 0.51±0.007  (7s)
+    [f7] ep 19  loss 0.7381  acc 75.27  F1w 75.27  pF1 75.28  gate a 0.50±0.014 v 0.51±0.007  (7s)
+    [f7] ep 20  loss 0.7266  acc 75.82  F1w 75.82  pF1 75.84  gate a 0.50±0.014 v 0.51±0.008  (7s)
+    [f7] ep 21  loss 0.7227  acc 76.37  F1w 76.37  pF1 76.40  gate a 0.50±0.015 v 0.51±0.008  (7s)
+    [f7] ep 22  loss 0.6994  acc 76.92  F1w 76.92  pF1 76.97  gate a 0.50±0.015 v 0.51±0.008  (7s)
+    [f7] early stop at epoch 22 (no participant-F1 gain for 15 epochs)
+    [f7] BEST ep7  acc 81.87  F1w 81.87  participant-F1 82.02
+
+  --- fold 8/10  train 1641  val 182 ---
+    [f8] ep  1  loss 1.0970  acc 67.58  F1w 67.06  pF1 67.97  gate a 0.50±0.001 v 0.50±0.002  (8s)
+    [f8] ep  2  loss 1.0116  acc 68.68  F1w 68.67  pF1 68.53  gate a 0.50±0.001 v 0.50±0.001  (7s)
+    [f8] ep  3  loss 0.9955  acc 70.33  F1w 70.33  pF1 69.70  gate a 0.49±0.003 v 0.50±0.002  (7s)
+    [f8] ep  4  loss 0.9696  acc 70.88  F1w 70.87  pF1 70.28  gate a 0.49±0.005 v 0.50±0.003  (7s)
+    [f8] ep  5  loss 0.9510  acc 73.08  F1w 72.94  pF1 71.91  gate a 0.49±0.005 v 0.50±0.004  (7s)
+    [f8] ep  6  loss 0.9295  acc 72.53  F1w 72.47  pF1 72.55  gate a 0.49±0.006 v 0.50±0.005  (7s)
+    [f8] ep  7  loss 0.9208  acc 73.63  F1w 73.58  pF1 73.11  gate a 0.49±0.008 v 0.50±0.005  (7s)
+    [f8] ep  8  loss 0.9020  acc 73.63  F1w 73.60  pF1 73.13  gate a 0.49±0.007 v 0.49±0.007  (7s)
+    [f8] ep  9  loss 0.8936  acc 75.82  F1w 75.80  pF1 75.42  gate a 0.49±0.008 v 0.49±0.008  (7s)
+    [f8] ep 10  loss 0.8782  acc 75.27  F1w 75.18  pF1 74.79  gate a 0.49±0.008 v 0.50±0.008  (7s)
+    [f8] ep 11  loss 0.8632  acc 75.27  F1w 75.18  pF1 74.79  gate a 0.49±0.007 v 0.50±0.006  (7s)
+    [f8] ep 12  loss 0.8519  acc 75.27  F1w 75.18  pF1 74.79  gate a 0.49±0.007 v 0.49±0.006  (7s)
+    [f8] ep 13  loss 0.8401  acc 75.27  F1w 75.18  pF1 74.79  gate a 0.49±0.007 v 0.49±0.006  (7s)
+    [f8] ep 14  loss 0.8228  acc 75.82  F1w 75.75  pF1 75.38  gate a 0.48±0.007 v 0.49±0.007  (7s)
+    [f8] ep 15  loss 0.8182  acc 74.18  F1w 74.04  pF1 73.61  gate a 0.48±0.007 v 0.49±0.008  (7s)
+    [f8] ep 16  loss 0.7858  acc 74.18  F1w 74.08  pF1 73.64  gate a 0.49±0.007 v 0.49±0.009  (7s)
+    [f8] ep 17  loss 0.7643  acc 74.18  F1w 74.08  pF1 73.64  gate a 0.49±0.007 v 0.49±0.009  (7s)
+    [f8] ep 18  loss 0.7528  acc 71.98  F1w 71.83  pF1 71.32  gate a 0.49±0.007 v 0.49±0.009  (7s)
+    [f8] ep 19  loss 0.7475  acc 72.53  F1w 72.31  pF1 72.37  gate a 0.49±0.007 v 0.49±0.009  (7s)
+    [f8] ep 20  loss 0.7229  acc 70.88  F1w 70.77  pF1 70.76  gate a 0.49±0.008 v 0.49±0.009  (7s)
+    [f8] ep 21  loss 0.7062  acc 70.33  F1w 70.20  pF1 70.17  gate a 0.49±0.008 v 0.50±0.009  (7s)
+    [f8] ep 22  loss 0.7074  acc 71.43  F1w 71.30  pF1 71.32  gate a 0.49±0.007 v 0.50±0.009  (7s)
+    [f8] ep 23  loss 0.6823  acc 70.88  F1w 70.73  pF1 70.72  gate a 0.49±0.007 v 0.50±0.010  (7s)
+    [f8] ep 24  loss 0.6703  acc 71.43  F1w 71.30  pF1 71.32  gate a 0.49±0.007 v 0.50±0.010  (7s)
+    [f8] early stop at epoch 24 (no participant-F1 gain for 15 epochs)
+    [f8] BEST ep9  acc 75.82  F1w 75.80  participant-F1 75.42
+
+  --- fold 9/10  train 1641  val 182 ---
+    [f9] ep  1  loss 1.1153  acc 73.08  F1w 72.75  pF1 72.53  gate a 0.50±0.000 v 0.49±0.001  (8s)
+    [f9] ep  2  loss 1.0369  acc 74.73  F1w 74.66  pF1 74.70  gate a 0.50±0.000 v 0.49±0.001  (7s)
+    [f9] ep  3  loss 1.0060  acc 80.77  F1w 80.75  pF1 80.84  gate a 0.50±0.004 v 0.50±0.004  (7s)
+    [f9] ep  4  loss 0.9806  acc 79.67  F1w 79.61  pF1 79.65  gate a 0.49±0.004 v 0.50±0.006  (7s)
+    [f9] ep  5  loss 0.9435  acc 77.47  F1w 77.43  pF1 77.43  gate a 0.49±0.006 v 0.50±0.009  (7s)
+    [f9] ep  6  loss 0.9150  acc 77.47  F1w 77.30  pF1 77.24  gate a 0.49±0.007 v 0.50±0.009  (7s)
+    [f9] ep  7  loss 0.9125  acc 78.57  F1w 78.51  pF1 78.52  gate a 0.49±0.007 v 0.50±0.012  (7s)
+    [f9] ep  8  loss 0.8997  acc 76.92  F1w 76.84  pF1 76.80  gate a 0.50±0.008 v 0.49±0.014  (7s)
+    [f9] ep  9  loss 0.8965  acc 75.82  F1w 75.66  pF1 75.56  gate a 0.50±0.009 v 0.50±0.017  (7s)
+    [f9] ep 10  loss 0.8929  acc 75.82  F1w 75.56  pF1 75.43  gate a 0.49±0.010 v 0.49±0.018  (7s)
+    [f9] ep 11  loss 0.8622  acc 76.92  F1w 76.81  pF1 76.75  gate a 0.49±0.012 v 0.49±0.017  (7s)
+    [f9] ep 12  loss 0.8458  acc 76.37  F1w 76.19  pF1 76.10  gate a 0.50±0.014 v 0.49±0.019  (7s)
+    [f9] ep 13  loss 0.8526  acc 76.92  F1w 76.81  pF1 76.75  gate a 0.49±0.016 v 0.49±0.020  (7s)
+    [f9] ep 14  loss 0.8374  acc 76.92  F1w 76.87  pF1 76.84  gate a 0.49±0.017 v 0.49±0.021  (7s)
+    [f9] ep 15  loss 0.8207  acc 76.92  F1w 76.84  pF1 76.80  gate a 0.49±0.018 v 0.49±0.021  (7s)
+    [f9] ep 16  loss 0.8173  acc 76.92  F1w 76.84  pF1 76.80  gate a 0.49±0.019 v 0.50±0.021  (7s)
+    [f9] ep 17  loss 0.7897  acc 76.37  F1w 76.30  pF1 76.26  gate a 0.49±0.020 v 0.50±0.021  (7s)
+    [f9] ep 18  loss 0.7566  acc 75.82  F1w 75.74  pF1 75.67  gate a 0.49±0.020 v 0.50±0.020  (7s)
+    [f9] early stop at epoch 18 (no participant-F1 gain for 15 epochs)
+    [f9] BEST ep3  acc 80.77  F1w 80.75  participant-F1 80.84
+
+  --- fold 10/10  train 1641  val 182 ---
+    [f10] ep  1  loss 1.0968  acc 69.23  F1w 69.21  pF1 67.15  gate a 0.50±0.002 v 0.50±0.001  (8s)
+    [f10] ep  2  loss 1.0415  acc 65.93  F1w 65.17  pF1 64.42  gate a 0.50±0.002 v 0.50±0.003  (7s)
+    [f10] ep  3  loss 0.9921  acc 68.68  F1w 68.67  pF1 67.81  gate a 0.51±0.002 v 0.50±0.004  (7s)
+    [f10] ep  4  loss 0.9795  acc 71.98  F1w 71.89  pF1 71.25  gate a 0.50±0.002 v 0.51±0.006  (7s)
+    [f10] ep  5  loss 0.9448  acc 75.82  F1w 75.77  pF1 74.55  gate a 0.49±0.003 v 0.50±0.005  (7s)
+    [f10] ep  6  loss 0.9272  acc 75.82  F1w 75.77  pF1 74.55  gate a 0.49±0.005 v 0.50±0.005  (7s)
+    [f10] ep  7  loss 0.9119  acc 75.27  F1w 75.17  pF1 73.89  gate a 0.49±0.006 v 0.50±0.006  (7s)
+    [f10] ep  8  loss 0.8948  acc 71.43  F1w 71.32  pF1 69.86  gate a 0.49±0.005 v 0.50±0.007  (7s)
+    [f10] ep  9  loss 0.8916  acc 73.08  F1w 73.03  pF1 72.23  gate a 0.49±0.005 v 0.50±0.008  (7s)
+    [f10] ep 10  loss 0.8800  acc 73.08  F1w 73.03  pF1 72.23  gate a 0.49±0.004 v 0.50±0.009  (7s)
+    [f10] ep 11  loss 0.8648  acc 73.63  F1w 73.61  pF1 72.88  gate a 0.50±0.005 v 0.50±0.009  (7s)
+    [f10] ep 12  loss 0.8467  acc 74.18  F1w 74.13  pF1 73.39  gate a 0.49±0.005 v 0.50±0.008  (7s)
+    [f10] ep 13  loss 0.8309  acc 73.63  F1w 73.53  pF1 72.73  gate a 0.49±0.006 v 0.50±0.008  (7s)
+    [f10] ep 14  loss 0.8074  acc 74.73  F1w 74.69  pF1 73.99  gate a 0.49±0.006 v 0.50±0.009  (7s)
+    [f10] ep 15  loss 0.7945  acc 74.18  F1w 74.13  pF1 73.99  gate a 0.49±0.005 v 0.50±0.010  (7s)
+    [f10] ep 16  loss 0.7785  acc 73.63  F1w 73.56  pF1 73.39  gate a 0.49±0.005 v 0.50±0.010  (7s)
+    [f10] ep 17  loss 0.7649  acc 73.63  F1w 73.59  pF1 72.84  gate a 0.49±0.006 v 0.50±0.010  (7s)
+    [f10] ep 18  loss 0.7548  acc 72.53  F1w 72.51  pF1 72.32  gate a 0.49±0.007 v 0.50±0.010  (7s)
+    [f10] ep 19  loss 0.7331  acc 71.43  F1w 71.41  pF1 71.17  gate a 0.49±0.007 v 0.50±0.010  (7s)
+    [f10] ep 20  loss 0.7222  acc 70.33  F1w 70.31  pF1 70.02  gate a 0.49±0.007 v 0.50±0.010  (7s)
+    [f10] early stop at epoch 20 (no participant-F1 gain for 15 epochs)
+    [f10] BEST ep5  acc 75.82  F1w 75.77  participant-F1 74.55
+
+  --- mddformer: per-fold ---
+  fold     acc    prec     rec     F1w   F1mac     pF1   ep
+     1   79.23   79.25   79.23   79.23   79.23   79.44    7
+     2   72.68   72.69   72.68   72.67   72.67   73.47   16
+     3   72.13   72.13   72.13   72.13   72.13   72.16    8
+     4   77.47   78.04   77.47   77.36   77.36   77.35    4
+     5   80.22   81.45   80.22   80.02   80.02   79.09   18
+     6   78.57   79.00   78.57   78.49   78.49   78.20    9
+     7   81.87   81.87   81.87   81.87   81.87   82.02    7
+     8   75.82   75.94   75.82   75.80   75.80   75.42    9
+     9   80.77   80.85   80.77   80.75   80.74   80.84    3
+    10   75.82   76.00   75.82   75.77   75.75   74.55    5
+  MEAN   77.46   77.72   77.46   77.41   77.41   77.25
+   STD    3.15    3.28    3.15    3.13    3.13    3.09
+
+  --- mddformer: pooled out-of-fold (all 1823 predictions) ---
+    accuracy                   77.45
+    precision_weighted         77.57
+    recall_weighted            77.45
+    f1_weighted                77.43
+    f1_macro                   77.42
+    participant_f1_macro       76.06
+    participant_accuracy       76.27
+    confusion [[TN,FP],[FN,TP]]  [[740, 175], [236, 672]]
+
+  --- mddformer vs published ---
+    MDDformer   acc 76.88 / F1 76.85   (sample-level StratifiedKFold)
+    LMTformer   F1 82.74
+    ours        acc 77.46 / F1 77.41   (delta acc +0.58, F1 +0.56)
+
+Saved -> /home/rit/Desktop/Capstone_G2/LMVD2/results/metrics_v2.json
+Saved -> /home/rit/Desktop/Capstone_G2/LMVD2/results/train_log_v2.txt

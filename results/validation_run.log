@@ -1,0 +1,157 @@
+==============================================================================
+1. FILE STRUCTURE
+==============================================================================
+
+  audio  /home/rit/Desktop/Capstone_G2/LMVD/LMVD_Feature/Audio_feature
+         1823 files (*.npy), 0.52 GB
+         e.g. ['001.npy', '002.npy', '003.npy'] ... ['600.npy', '601.npy']
+
+  video  /home/rit/Desktop/Capstone_G2/LMVD/LMVD_Feature/Video_feature
+         1823 files (*.csv), 61.48 GB
+         e.g. ['001.csv', '002.csv', '003.csv'] ... ['600.csv', '601.csv']
+
+  label  /home/rit/Desktop/Capstone_G2/LMVD/LMVD-main/label
+         1823 files (*.csv), 0.00 GB
+         e.g. ['001_Depression.csv', '002_Depression.csv', '003_Depression.csv'] ... ['600_Depression.csv', '601_Depression.csv']
+
+  ID zero-padding widths: {4: 1222, 3: 601}
+    width 3: 601 files, ids 1-601
+    width 4: 1222 files, ids 602-1824
+  -> organisation is PER-SAMPLE (one file per vlog); no per-participant
+     directory grouping and no participant id field anywhere.
+
+==============================================================================
+2. SAMPLE INVENTORY & MODALITY COVERAGE
+==============================================================================
+
+  audio-only (no video) : []
+  video-only (no audio) : []
+  missing label file    : []
+  complete samples      : 1823
+  id range 1-1824, gaps in numbering: [1424]
+
+==============================================================================
+3. LABELS
+==============================================================================
+
+  label encoding: first COLUMN HEADER of <id>_Depression.csv
+  depressed (1)     : 908   (paper: 908)
+  non-depressed (0) : 915   (paper: 915)
+  other values      : []
+
+==============================================================================
+4. AUDIO MODALITY
+==============================================================================
+
+  raw waveform/media files found : 0
+  paper claims raw audio released: True
+  precomputed VGGish present     : yes, dtype=float32, dim=128 (expected 128)
+  -> audio is FROZEN VGGish embeddings only; no waveform model can be run.
+
+==============================================================================
+5. VISUAL STREAMING PASS  (1823 samples, 3 workers, mode=uniform, build_cache=False)
+==============================================================================
+
+  Parsing ~61 GB of OpenFace CSV...
+    50/1823  (10s elapsed, 5.8 min remaining)
+    100/1823  (21s elapsed, 6.1 min remaining)
+    150/1823  (31s elapsed, 5.7 min remaining)
+    200/1823  (39s elapsed, 5.3 min remaining)
+    250/1823  (48s elapsed, 5.1 min remaining)
+    300/1823  (58s elapsed, 4.9 min remaining)
+    350/1823  (69s elapsed, 4.8 min remaining)
+    400/1823  (78s elapsed, 4.6 min remaining)
+    450/1823  (88s elapsed, 4.5 min remaining)
+    500/1823  (96s elapsed, 4.2 min remaining)
+    550/1823  (106s elapsed, 4.1 min remaining)
+    600/1823  (117s elapsed, 4.0 min remaining)
+    650/1823  (127s elapsed, 3.8 min remaining)
+    700/1823  (140s elapsed, 3.7 min remaining)
+    750/1823  (159s elapsed, 3.8 min remaining)
+    800/1823  (167s elapsed, 3.6 min remaining)
+    850/1823  (178s elapsed, 3.4 min remaining)
+    900/1823  (187s elapsed, 3.2 min remaining)
+    950/1823  (200s elapsed, 3.1 min remaining)
+    1000/1823  (211s elapsed, 2.9 min remaining)
+    1050/1823  (220s elapsed, 2.7 min remaining)
+    1100/1823  (230s elapsed, 2.5 min remaining)
+    1150/1823  (259s elapsed, 2.5 min remaining)
+    1200/1823  (288s elapsed, 2.5 min remaining)
+    1250/1823  (312s elapsed, 2.4 min remaining)
+    1300/1823  (329s elapsed, 2.2 min remaining)
+    1350/1823  (345s elapsed, 2.0 min remaining)
+    1400/1823  (355s elapsed, 1.8 min remaining)
+    1450/1823  (385s elapsed, 1.6 min remaining)
+    1500/1823  (410s elapsed, 1.5 min remaining)
+    1550/1823  (433s elapsed, 1.3 min remaining)
+    1600/1823  (450s elapsed, 1.0 min remaining)
+    1650/1823  (465s elapsed, 0.8 min remaining)
+    1700/1823  (478s elapsed, 0.6 min remaining)
+    1750/1823  (487s elapsed, 0.3 min remaining)
+    1800/1823  (494s elapsed, 0.1 min remaining)
+    1823/1823  (495s elapsed, 0.0 min remaining)
+
+==============================================================================
+6. FEATURE DIMENSIONS & INTEGRITY
+==============================================================================
+
+  block          actual  paper
+  au_r               17  17 AUs
+  au_c               18  (not described separately)
+  landmarks         136  68 pts = 136
+  gaze                8  4 x 12 = 48
+  pose                6  6
+  TOTAL             185
+
+  parse_failures    : 0
+  empty_visual      : 6   ['0711', '0814', '0841', '0973', '1041', '1287']
+  empty_audio       : 0
+  visual_nan        : 0
+  audio_nan         : 0
+  nan_after_fill    : 6   ['0711', '0814', '0841', '0973', '1041', '1287']
+  zero_frames       : 0
+  low_success       : 203   ['026', '047', '081', '093', '111', '116', '118', '213']
+
+  duration (s): n=1823 min=1.4 med=293.1 mean=379.6 max=8193.1
+  total hours : 192.2  (paper: 214)
+  fps         : min=6.0 med=30.0 max=59.7
+  visual steps used : med=915 (<915 => padded: 135 samples)
+  audio steps raw   : min=1 med=378 max=11044 (>186 => truncated: 1332 samples)
+  duration outliers: p1=5.5 p5=19.8 p95=1037.3 p99=1797.7
+
+==============================================================================
+7. PARTICIPANT STRUCTURE
+==============================================================================
+
+  explicit participant id field in release : NONE
+  paper claims participants                : 1475
+  samples                                  : 1823
+  => implied mean samples/participant      : 1.236
+  Per-participant distribution CANNOT be measured from the release;
+  it is inferred downstream in lmvd/splits.py by clustering the median
+  landmark-shape signature cached above. See the split-leakage report.
+
+==============================================================================
+8. PAPER CLAIM vs ACTUAL DATA
+==============================================================================
+
+  check                  paper                        actual                           result
+  --------------------------------------------------------------------------------------------
+  sample count           1823                         1823                             PASS
+  depressed count        908                          908                              PASS
+  non-depressed count    915                          915                              PASS
+  AU dimensionality      17                           17 _r (+18 _c avail)             PASS
+  landmark dims          68 pts (136)                 136                              PASS
+  gaze dims              4x12 = 48                    8 real cols exist                FAIL
+  head pose dims         6                            6                                PASS
+  raw audio released     yes                          0 media files found              FAIL
+  VGGish dim             128                          128                              PASS
+  participant ids        1475 participants            no participant field in release  FAIL
+  total hours            214                          192.2                            PASS
+  parse integrity        all files readable           0 failures                       PASS
+
+  9/12 checks passed, 3 failed.
+  elapsed: 8.2 min
+
+  report -> /home/rit/Desktop/Capstone_G2/LMVD2/results/dataset_validation_report.md
+  report -> /home/rit/Desktop/Capstone_G2/LMVD2/results/dataset_validation_report.json
